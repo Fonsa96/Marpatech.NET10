@@ -1,7 +1,7 @@
 {
-  "Version": "1.0.6",
-  "DownloadUrl": "https://github.com/Fonsa96/Marpatech.NET10/raw/main/Marpatech_v1.0.6.zip",
-  "ZipFileName": "Marpatech_v1.0.6.zip",
+  "Version": "1.0.7",
+  "DownloadUrl": "https://github.com/Fonsa96/Marpatech.NET10/raw/main/Marpatech_v1.0.7.zip",
+  "ZipFileName": "Marpatech_v1.0.7.zip",
   "Mandatory": false,
-  "ReleaseNotes": "nuovo test release"
+  "ReleaseNotes": "test aggiornamento"
 }
